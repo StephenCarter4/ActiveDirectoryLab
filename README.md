@@ -100,8 +100,9 @@ Add the IP address of the domain controller, the internal network will use this 
 <img width="498" height="253" alt="image" src="https://github.com/user-attachments/assets/9a5798de-aaff-4a8c-9d58-9f76cd77cbf7" />
 <br />
 <br />
-Once finished, right click the Domain Controller and select 'Authorize' <br />
-Next we will run a script that randomly generates users under a new OU called "_EMPLOYEES" <br /> <br />
+Once finished, right click the Domain Controller and select 'Authorize' <br /><br />
+Optional step to create fake users: <br />
+We will run a script that randomly generates users under a new OU called "_EMPLOYEES" <br /> <br />
 Download this script on the server <br />
 https://github.com/joshmadakor1/AD_PS/blob/master/Generate-Names-Create-Users.ps1 <br /> <br />
 Run Windows Powershell ISE as Administrator then select File > Open > Script <br />
